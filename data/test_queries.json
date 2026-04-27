@@ -1,0 +1,47 @@
+{
+  "queries": [
+    {"text": "What element has the atomic number 79?", "label": "parametric"},
+    {"text": "Who invented the telephone?", "label": "parametric"},
+    {"text": "What is the freezing point of water in Fahrenheit?", "label": "parametric"},
+    {"text": "Name the largest ocean on Earth.", "label": "parametric"},
+    {"text": "What is mitochondria commonly called?", "label": "parametric"},
+    {"text": "Who wrote Pride and Prejudice?", "label": "parametric"},
+    {"text": "What planet is known as the Red Planet?", "label": "parametric"},
+    {"text": "What gas do plants absorb during photosynthesis?", "label": "parametric"},
+    {"text": "What is the tallest mountain in the world?", "label": "parametric"},
+    {"text": "How many sides does a hexagon have?", "label": "parametric"},
+
+    {"text": "What are the recommended dosages listed in the clinical trial report?", "label": "rag"},
+    {"text": "Summarize the conclusions from chapter 5 of the textbook.", "label": "rag"},
+    {"text": "Based on the project proposal, what is the estimated budget?", "label": "rag"},
+    {"text": "What security vulnerabilities are mentioned in the audit report?", "label": "rag"},
+    {"text": "According to the user manual, how do I reset the device?", "label": "rag"},
+    {"text": "What performance benchmarks are reported in the whitepaper?", "label": "rag"},
+    {"text": "Find the author's main thesis in the uploaded dissertation.", "label": "rag"},
+    {"text": "What compliance requirements are listed in the regulatory document?", "label": "rag"},
+    {"text": "Extract the key statistics from the annual report.", "label": "rag"},
+    {"text": "What limitations does the study acknowledge in the discussion section?", "label": "rag"},
+
+    {"text": "What awards has the director of Parasite won?", "label": "knowledge_graph"},
+    {"text": "How is Tim Cook connected to Apple and Steve Jobs?", "label": "knowledge_graph"},
+    {"text": "Which drugs target the ACE2 receptor?", "label": "knowledge_graph"},
+    {"text": "What are the predecessor languages that influenced Go programming language?", "label": "knowledge_graph"},
+    {"text": "Who are the board members of Microsoft and what other companies do they serve?", "label": "knowledge_graph"},
+    {"text": "List all countries that are members of both NATO and the EU.", "label": "knowledge_graph"},
+    {"text": "What biological pathways connect insulin resistance to cardiovascular disease?", "label": "knowledge_graph"},
+    {"text": "What films star both Robert Downey Jr and Scarlett Johansson?", "label": "knowledge_graph"},
+    {"text": "Trace the ownership chain from YouTube to its ultimate parent company.", "label": "knowledge_graph"},
+    {"text": "Which researchers have co-authored papers with both Hinton and LeCun?", "label": "knowledge_graph"},
+
+    {"text": "What is the cube root of 729?", "label": "tool"},
+    {"text": "How many minutes are in 3.5 hours?", "label": "tool"},
+    {"text": "What will $5000 grow to in 10 years at 7% annual compound interest?", "label": "tool"},
+    {"text": "Convert 30 degrees Celsius to Fahrenheit.", "label": "tool"},
+    {"text": "Calculate the hypotenuse of a right triangle with sides 5 and 12.", "label": "tool"},
+    {"text": "What is 17 factorial?", "label": "tool"},
+    {"text": "Compute the sum of all integers from 1 to 1000.", "label": "tool"},
+    {"text": "What is today's date?", "label": "tool"},
+    {"text": "Solve 2x^2 + 3x - 5 = 0.", "label": "tool"},
+    {"text": "What percentage is 47 out of 320?", "label": "tool"}
+  ]
+}
